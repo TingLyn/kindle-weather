@@ -1,0 +1,11 @@
+services:
+  kindle-weather:
+    build: .
+    container_name: kindle-weather
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      WEATHER_PLACE: 苏州
+      WEATHER_LAT: "31.2989"
+      WEATHER_LON: "120.5853"
